@@ -368,6 +368,7 @@ html.pin-on .frame__img:not(.on0):not(.on){clip-path:inset(0 0 0 100%)}
   html.hpin-on .track{will-change:transform;gap:24px;padding-inline:var(--pad)}
   html.hpin-on .pcard{flex:0 0 auto;height:min(640px,56svh);aspect-ratio:520/640}
   html.hpin-on .pcol{flex:0 0 auto;width:calc(min(640px,56svh)*.8125);height:min(640px,56svh)}
+  html.hpin-on .pcard--sm{flex:1 1 0;height:auto;min-height:0;aspect-ratio:auto}
 }
 
 /* ---------- S7 ANATOMÍA ---------- */
